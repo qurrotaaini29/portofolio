@@ -1,0 +1,137 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.nav {
+  background-color: burlywood;
+  color: aliceblue;
+  border: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  height: 10pv;
+  width: 100%;
+  box-shadow: 10px 0px 30px;
+}
+.list-nav {
+  display: flex;
+  flex-direction: row;
+  float: left;
+  margin: 5px;
+  padding: 10px;
+  list-style-type: none;
+  text-decoration: none;
+  font-weight: bold;
+  color: aliceblue;
+}
+.list-nav:hover{
+  color: black;
+}
+.img {
+  width: 30%;
+  border: black 9px solid;
+  border-radius: 40%;
+  padding: 30px;
+  transition: 0.5s;
+}
+.img:hover {
+  border-radius: 80%;
+  transform: scale(1);
+  rotate: 10px;
+  box-shadow: 0px 0px 20px 15px rgb(18, 15, 14);
+}
+.btn {
+  padding: 20px;
+  margin: 30px;
+  font-size: medium;
+  background-color:  rgb(205, 153, 86);
+  color: black;
+  transition: 0.5s;
+  border-radius: 15px;
+  font-size: larger;
+  text-decoration: none;
+}
+.btn:hover {
+  background-color: rgb(187, 113, 60);
+  border-radius: 30px;
+  transform: scale(1);
+  rotate: 10px;
+  box-shadow: 0px 0px 10px 10px rgb(21, 20, 19);
+}
+.fotter {
+  text-align: center;
+  background-color: rgb(187, 113, 60);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: azure;
+  margin: 10px;
+  padding: 10px;
+  text-decoration: none;
+  font-size: large;
+}
+.fotter:hover {
+  color: black;
+}
+.titik {
+  display: flex;
+  text-decoration: none;
+  color: aliceblue;
+}
+.text {
+  display: flex;
+  justify-content: center;
+  font-size: 30pt;
+}
+.sosial {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 15pt;
+}
+.text2 {
+  display: flex;
+  text-align: center;
+  padding: 80px;
+}
+
+.text2 h2{
+margin-top: 50px;
+}
+
+.pendidikan{
+  text-align: center;
+  align-content: center;
+  font-size: 15pt;
+}
+.boxkiri, .boxtengah, .boxkanan {
+  width: 300px;
+  height: 320px;
+  text-align: center;
+  padding: 30px 30px;
+  margin: 70px 20px 20px 55px;
+  border-radius: 10px;
+  float: left;
+  background-color: rgb(222, 184, 135);
+  transition: 0.1s ease-in;
+}
+
+.boxkiri:hover, .boxtengah:hover, .boxkanan:hover{
+  background-color: rgba(255, 255, 255, 0);
+}
+.gambar1, .gambar2, .gambar3{
+    width: 300px;
+  height: 320px;
+  text-align: center;
+  padding: 30px 30px;
+  margin: 70px 20px 20px 55px;
+  border-radius: 10px;
+  float: left;
+}
+.icon{
+  width: 100px;
+  border-radius: 100%;
+
+}
